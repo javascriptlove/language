@@ -377,7 +377,7 @@ export const courses: Course[] = [
             number: 3,
             title: "La salud",
             titlePl: "Zdrowie",
-            topics: ["części ciała", "me duele", "tener que, hay que"],
+            topics: ["części ciała", "me duele", "tener que, deber"],
             lessons: [
               { slug: "me-duele-la-cabeza", title: "Me duele la cabeza" },
               { slug: "en-el-medico", title: "En el médico" },

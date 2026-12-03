@@ -196,6 +196,10 @@ import { lesson as spanishG8MeEncantaLaPaella } from "./spanish/me-encanta-la-pa
 import { lesson as spanishG8EnElMercado } from "./spanish/en-el-mercado";
 import { lesson as spanishG8EnElRestaurante } from "./spanish/en-el-restaurante";
 import { lesson as spanishG8RepasoUnidad1 } from "./spanish/repaso-unidad-1-curso-8";
+import { lesson as spanishG8QueHayEnTuBarrio } from "./spanish/que-hay-en-tu-barrio";
+import { lesson as spanishG8ComoLlegoALaPlaza } from "./spanish/como-llego-a-la-plaza";
+import { lesson as spanishG8EnMetroOEnAutobus } from "./spanish/en-metro-o-en-autobus";
+import { lesson as spanishG8RepasoUnidad2 } from "./spanish/repaso-unidad-2-curso-8";
 import { lesson as italianMiAlzoAlleSette } from "./italian/mi-alzo-alle-sette";
 import { lesson as italianComeVaiAScuola } from "./italian/come-vai-a-scuola";
 import { lesson as italianIlFineSettimanaMiRiposo } from "./italian/il-fine-settimana-mi-riposo";
@@ -467,6 +471,10 @@ export const polish: SourceLanguage = {
     "spanish/grade-8/en-el-mercado": spanishG8EnElMercado,
     "spanish/grade-8/en-el-restaurante": spanishG8EnElRestaurante,
     "spanish/grade-8/repaso-unidad-1": spanishG8RepasoUnidad1,
+    "spanish/grade-8/que-hay-en-tu-barrio": spanishG8QueHayEnTuBarrio,
+    "spanish/grade-8/como-llego-a-la-plaza": spanishG8ComoLlegoALaPlaza,
+    "spanish/grade-8/en-metro-o-en-autobus": spanishG8EnMetroOEnAutobus,
+    "spanish/grade-8/repaso-unidad-2": spanishG8RepasoUnidad2,
     "italian/grade-7/mi-alzo-alle-sette": italianMiAlzoAlleSette,
     "italian/grade-7/come-vai-a-scuola": italianComeVaiAScuola,
     "italian/grade-7/il-fine-settimana-mi-riposo": italianIlFineSettimanaMiRiposo,

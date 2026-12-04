@@ -1,0 +1,287 @@
+import type { Lesson } from "../../types";
+
+export const lesson: Lesson = {
+  slug: "repaso-unidad-3",
+  chapter: 3,
+  number: 4,
+  title: "Repaso – Unidad 3",
+  titlePl: "Powtórka z rozdziału 3",
+  intro:
+    "Czas na powtórkę z rozdziału 3! Zrób ją dzień lub dwa po skończeniu rozdziału. Przejrzyj ściągi i słowniczek, rozwiąż zadania, a na koniec napisz test. Jeśli coś pójdzie słabo, wróć do właściwej lekcji: części ciała, doler oraz estar / tener – lekcja 1 („Me duele la cabeza”), przychodnia, tener que / deber i desde / desde hace – lekcja 2 („En el médico”), zdrowe nawyki, es importante + bezokolicznik, demasiado i más de – lekcja 3 („Una vida sana”).",
+  blocks: [
+    {
+      type: "goals",
+      items: [
+        "powiedzieć, co cię boli i jak się czujesz: me duelen las piernas, estoy cansada, tengo fiebre,",
+        "rozmawiać z lekarzem i powiedzieć, od kiedy coś ci dolega: desde ayer, desde hace tres días,",
+        "mówić o obowiązkach i radach: tienes que descansar, no debes correr, no tienes que ir al instituto,",
+        "opowiedzieć o swoich nawykach i dawać ogólne rady: es importante dormir bien,",
+        "mówić o ilości: demasiados dulces, poca fruta, más de ocho horas.",
+      ],
+    },
+    {
+      type: "grammar",
+      title: "Ściąga: doler, estar i tener",
+      paragraphs: [
+        "**doler** działa jak **gustar**: me / te / le / nos / os / les + **duele** (jedna rzecz) / **duelen** (kilka rzeczy). Przy częściach ciała – rodzajnik: me duele **la** cabeza (nie „mi cabeza”). Pytanie: **¿Qué te duele?** Zamiennie: **tengo dolor de** cabeza. → lekcja 1",
+        "**estar** + przymiotnik (odmienia się!): estoy enferm**o** / enferm**a**, cansado, resfriada, mareado, estoy mal / mejor. **tener** + rzeczownik (bez odmiany): tengo **fiebre**, **tos**, **gripe**, **un resfriado**. Pytanie: **¿Qué te pasa?** Życzenia: **¡Que te mejores!** → lekcja 1",
+      ],
+      table: {
+        headers: ["", "po hiszpańsku", "po polsku"],
+        rows: [
+          { cells: ["jedna rzecz", "Me duele la garganta.", "Boli mnie gardło."], speak: "Me duele la garganta." },
+          { cells: ["kilka rzeczy", "A Pablo le duelen las piernas.", "Pabla bolą nogi."], speak: "A Pablo le duelen las piernas." },
+          { cells: ["estar", "Lucía está cansada.", "Lucía jest zmęczona."], speak: "Lucía está cansada." },
+          { cells: ["tener", "Tengo fiebre y tos.", "Mam gorączkę i kaszel."], speak: "Tengo fiebre y tos." },
+        ],
+      },
+    },
+    {
+      type: "grammar",
+      title: "Ściąga: u lekarza – tener que, deber, desde",
+      paragraphs: [
+        "**tener que** + bezokolicznik = musieć: tengo que, tienes que, tiene que… **deber** + bezokolicznik = powinien: debo, debes, debe… Uwaga: **no tienes que** = nie musisz, **no debes** = nie powinieneś. Ogólnie: **hay que** = trzeba. → lekcja 2",
+        "Od kiedy? **desde** + moment: desde el sábado, desde ayer. **desde hace** + okres: desde hace dos días, desde hace una semana – czasownik w czasie teraźniejszym. Jak często? **tres veces al día**, **cada ocho horas**, **antes de / después de** comer, **durante** dos semanas. → lekcja 2",
+      ],
+      table: {
+        headers: ["", "po hiszpańsku", "po polsku"],
+        rows: [
+          { cells: ["musisz", "Tienes que tomar el jarabe.", "Musisz brać syrop."], speak: "Tienes que tomar el jarabe." },
+          { cells: ["nie musisz", "No tienes que ir al instituto.", "Nie musisz iść do szkoły."], speak: "No tienes que ir al instituto." },
+          { cells: ["nie powinieneś", "No debes hacer deporte.", "Nie powinieneś uprawiać sportu."], speak: "No debes hacer deporte." },
+          { cells: ["od dwóch dni", "Me duele desde hace dos días.", "Boli mnie od dwóch dni."], speak: "Me duele desde hace dos días." },
+          { cells: ["co osiem godzin", "Toma una pastilla cada ocho horas.", "Bierz tabletkę co osiem godzin."], speak: "Toma una pastilla cada ocho horas." },
+        ],
+      },
+    },
+    {
+      type: "grammar",
+      title: "Ściąga: zdrowe życie – es importante, demasiado, más de",
+      paragraphs: [
+        "Rada dla wszystkich: **es importante / es bueno / es malo / es necesario** + bezokolicznik: Es importante desayunar bien. No es bueno acostarse tarde. Cel: **para** + bezokolicznik: Hago deporte **para** estar en forma. → lekcja 3",
+        "**demasiado / bastante / poco** przed rzeczownikiem odmieniają się: demasiad**os** dulces, demasiad**a** sal, poc**a** fruta, bastant**e** agua. Po czasowniku i przed przymiotnikiem – nie: duermes **poco**, demasiado **tarde**. Z liczbą: **más de / menos de** ocho horas; w porównaniu: **más que** tú. **La mayoría / la mitad** + czasownik w l. poj. → lekcja 3",
+      ],
+      table: {
+        headers: ["", "po hiszpańsku", "po polsku"],
+        rows: [
+          { cells: ["rada", "Es bueno ir andando.", "Dobrze jest chodzić pieszo."], speak: "Es bueno ir andando." },
+          { cells: ["za dużo", "Comes demasiados dulces.", "Jesz za dużo słodyczy."], speak: "Comes demasiados dulces." },
+          { cells: ["mało", "Como poca verdura.", "Jem mało warzyw."], speak: "Como poca verdura." },
+          { cells: ["ponad", "Duermo más de ocho horas.", "Śpię ponad osiem godzin."], speak: "Duermo más de ocho horas." },
+        ],
+      },
+    },
+    {
+      type: "vocab",
+      title: "Najważniejsze słówka rozdziału 3",
+      groups: [
+        {
+          title: "Ciało",
+          items: [
+            { text: "la cabeza / la garganta", pl: "głowa / gardło" },
+            { text: "el estómago / la espalda", pl: "brzuch / plecy" },
+            { text: "el brazo / la mano", pl: "ręka (ramię) / dłoń" },
+            { text: "la pierna / el pie", pl: "noga / stopa" },
+            { text: "la rodilla / el tobillo", pl: "kolano / kostka" },
+            { text: "las muelas / los oídos", pl: "zęby trzonowe / uszy (słuch)" },
+          ],
+        },
+        {
+          title: "Choroba i lekarz",
+          items: [
+            { text: "estar enfermo / resfriado", pl: "być chorym / przeziębionym" },
+            { text: "tener fiebre / tos / gripe", pl: "mieć gorączkę / kaszel / grypę" },
+            { text: "el esguince", pl: "skręcenie" },
+            { text: "la cita / la consulta", pl: "wizyta / gabinet" },
+            { text: "la receta", pl: "recepta" },
+            { text: "la pastilla / el jarabe", pl: "tabletka / syrop" },
+            { text: "la venda / la tirita", pl: "bandaż / plaster" },
+            { text: "No es grave.", pl: "To nic poważnego." },
+          ],
+        },
+        {
+          title: "Zdrowe życie",
+          items: [
+            { text: "llevar una vida sana", pl: "prowadzić zdrowy tryb życia" },
+            { text: "hacer ejercicio", pl: "ćwiczyć, ruszać się" },
+            { text: "estar en forma", pl: "być w formie" },
+            { text: "la comida basura", pl: "niezdrowe jedzenie" },
+            { text: "los dulces / los refrescos", pl: "słodycze / napoje gazowane" },
+            { text: "las pantallas", pl: "ekrany" },
+            { text: "¿Con qué frecuencia…?", pl: "Jak często…?" },
+          ],
+        },
+      ],
+    },
+    {
+      type: "dialogue",
+      title: "La carrera de la Semana de la Salud",
+      titlePl: "Bieg na Tydzień Zdrowia",
+      context: "Ostatni dzień Tygodnia Zdrowia. Cała szkoła biegnie trzy kilometry wokół parku. Emma ma jeszcze bandaż na kostce, więc rozdaje wodę na mecie.",
+      cast: { "Profesor Ruiz": "m", Pablo: "m", Emma: "f", Carla: "f", "Lucía": "f" },
+      lines: [
+        { speaker: "Profesor Ruiz", text: "¡Muy bien, chicos! Tres kilómetros. ¿Qué tal estáis?", pl: "Bardzo dobrze! Trzy kilometry. Jak się czujecie?" },
+        { speaker: "Pablo", text: "Estoy muerto, profe. Me duelen las piernas… y un poco la cabeza.", pl: "Jestem wykończony, panie profesorze. Bolą mnie nogi… i trochę głowa." },
+        { speaker: "Profesor Ruiz", text: "Es normal. Tienes que beber agua. Emma, ¿le das una botella?", pl: "To normalne. Musisz pić wodę. Emma, dasz mu butelkę?" },
+        { speaker: "Emma", text: "¡Claro! Toma, Pablo. Yo hoy no puedo correr: todavía llevo la venda. La doctora dice que no debo hacer deporte hasta el lunes.", pl: "Jasne! Masz, Pablo. Ja dziś nie mogę biegać: wciąż mam bandaż. Lekarka mówi, że nie powinnam uprawiać sportu do poniedziałku." },
+        { speaker: "Carla", text: "¿Y todavía te duele el tobillo?", pl: "A kostka cię jeszcze boli?" },
+        { speaker: "Emma", text: "Ya no mucho. Solo cuando ando demasiado.", pl: "Już nie bardzo. Tylko kiedy za dużo chodzę." },
+        { speaker: "Lucía", text: "Yo estoy bien, pero un poco cansada. Después de una gripe, es normal, ¿no?", pl: "Ja czuję się dobrze, ale jestem trochę zmęczona. Po grypie to normalne, nie?" },
+        { speaker: "Pablo", text: "Profe, ¿cuántas veces a la semana hay que correr para estar en forma?", pl: "Panie profesorze, ile razy w tygodniu trzeba biegać, żeby być w formie?" },
+        { speaker: "Profesor Ruiz", text: "Es bueno hacer ejercicio tres o cuatro veces a la semana. Y es importante dormir bien. ¿Cuántas horas duermes ahora, Pablo?", pl: "Dobrze jest ćwiczyć trzy albo cztery razy w tygodniu. I ważne jest, żeby dobrze spać. Ile godzin teraz śpisz, Pablo?" },
+        { speaker: "Pablo", text: "Ahora me acuesto a las once. ¡Duermo más de ocho horas!", pl: "Teraz kładę się o jedenastej. Śpię ponad osiem godzin!" },
+        { speaker: "Carla", text: "¿En serio? ¿Y los videojuegos?", pl: "Serio? A gry?" },
+        { speaker: "Pablo", text: "Solo los fines de semana. Y mirad lo que tengo en la mochila: ¡una manzana!", pl: "Tylko w weekendy. I zobaczcie, co mam w plecaku: jabłko!" },
+        { speaker: "Lucía", text: "¡Pablo come fruta! ¡No me lo puedo creer!", pl: "Pablo je owoce! Nie mogę w to uwierzyć!" },
+        { speaker: "Profesor Ruiz", text: "¡Ja, ja! ¡Enhorabuena, Pablo! Esto sí es una vida sana.", pl: "Ha, ha! Gratulacje, Pablo! To się nazywa zdrowe życie." },
+      ],
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-dialogue",
+        kind: "choice",
+        skill: "Czytanie",
+        title: "Bieg",
+        instruction: "Przeczytaj dialog i odpowiedz na pytania.",
+        items: [
+          { prompt: "Co boli Pabla po biegu?", options: ["kostka", "nogi i trochę głowa", "plecy"], answer: 1 },
+          { prompt: "Dlaczego Emma nie biegnie?", options: ["ma grypę", "wciąż ma bandaż na kostce", "nie lubi biegać"], answer: 1 },
+          { prompt: "Do kiedy Emma nie powinna uprawiać sportu?", options: ["do poniedziałku", "do soboty", "przez miesiąc"], answer: 0 },
+          { prompt: "Dlaczego Lucía jest zmęczona?", options: ["za mało śpi", "niedawno miała grypę", "biegła najszybciej"], answer: 1 },
+          { prompt: "Ile razy w tygodniu dobrze jest ćwiczyć według profesora?", options: ["raz", "trzy albo cztery razy", "codziennie dwa razy"], answer: 1 },
+          { prompt: "Co się zmieniło u Pabla?", options: ["śpi ponad osiem godzin i je owoce", "gra codziennie w gry", "chodzi na pływanie"], answer: 0 },
+        ],
+      },
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-doler",
+        kind: "fill",
+        skill: "Gramatyka",
+        title: "Doler, estar, tener",
+        instruction: "Uzupełnij zdania. Polskie podpowiedzi są w nawiasach.",
+        items: [
+          { before: "Me", after: "los pies.", answers: ["duelen"], hint: "(bolą)" },
+          { before: "A Emma le", after: "el tobillo.", answers: ["duele"], hint: "(boli)" },
+          { before: "¿Qué te", after: ", Lucía? – Tengo gripe.", answers: ["pasa"], hint: "(co ci jest)" },
+          { before: "Lucía", after: "cansada.", answers: ["está"], hint: "(jest)" },
+          { before: "Pablo", after: "fiebre: treinta y ocho grados.", answers: ["tiene"], hint: "(ma)" },
+          { before: "Estamos", after: "porque corremos tres kilómetros.", answers: ["cansados"], hint: "(zmęczeni)" },
+          { before: "Tengo dolor", after: "muelas.", answers: ["de"], hint: "(ból zęba)" },
+        ],
+      },
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-medico",
+        kind: "fill",
+        skill: "Gramatyka",
+        title: "U lekarza",
+        instruction: "Uzupełnij zdania. Polskie podpowiedzi są w nawiasach.",
+        items: [
+          { before: "Me duele la garganta", after: "hace tres días.", answers: ["desde"], hint: "(od trzech dni)" },
+          { before: "Tengo tos desde el", after: ".", answers: ["lunes"], hint: "(od poniedziałku)" },
+          { before: "Tienes", after: "tomar el jarabe dos veces al día.", answers: ["que"], hint: "(musisz)" },
+          { before: "No", after: "comer muchos dulces.", answers: ["debes"], hint: "(nie powinieneś)" },
+          { before: "Mañana es sábado: no", after: "que ir al instituto.", answers: ["tienes"], hint: "(nie musisz)" },
+          { before: "Toma una pastilla cada", after: "horas.", answers: ["ocho"], hint: "(co osiem godzin)" },
+          { before: "No puedes hacer deporte", after: "dos semanas.", answers: ["durante"], hint: "(przez)" },
+        ],
+      },
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-sana",
+        kind: "choice",
+        skill: "Gramatyka",
+        title: "Una vida sana",
+        instruction: "Wybierz poprawną formę.",
+        items: [
+          { prompt: "Pablo come ___ patatas fritas.", options: ["demasiado", "demasiadas", "demasiados"], answer: 1, speakOptions: true },
+          { prompt: "Daniel se acuesta ___ tarde.", options: ["demasiado", "demasiada", "demasiados"], answer: 0, speakOptions: true },
+          { prompt: "Duermo ___ ocho horas.", options: ["más que", "más de", "más"], answer: 1, speakOptions: true },
+          { prompt: "Emma duerme ___ Pablo.", options: ["más de", "más que", "más como"], answer: 1, speakOptions: true },
+          { prompt: "„Ważne jest, żeby pić wodę.”", options: ["Es importante beber agua.", "Está importante beber agua.", "Es importante bebo agua."], answer: 0, speakOptions: true },
+          { prompt: "La mayoría de la clase ___ fruta todos los días.", options: ["comen", "come", "comemos"], answer: 1, speakOptions: true, explanation: "la mayoría + czasownik w liczbie pojedynczej." },
+        ],
+      },
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-order",
+        kind: "order",
+        skill: "Pisanie",
+        title: "Ułóż zdania",
+        instruction: "Klikaj wyrazy w odpowiedniej kolejności. Kliknij wyraz w odpowiedzi, aby go cofnąć.",
+        items: [
+          { words: ["duelen", "Me", "piernas", "las"], answer: "Me duelen las piernas.", pl: "Bolą mnie nogi." },
+          { words: ["fiebre", "Tengo", "ayer", "desde"], answer: "Tengo fiebre desde ayer.", pl: "Mam gorączkę od wczoraj." },
+          { words: ["que", "descansar", "Tienes", "mucho"], answer: "Tienes que descansar mucho.", pl: "Musisz dużo odpoczywać." },
+          { words: ["bueno", "andando", "ir", "Es"], answer: "Es bueno ir andando.", pl: "Dobrze jest chodzić pieszo." },
+          { words: ["mejores", "¡Que", "te"], answer: "¡Que te mejores!", pl: "Zdrowiej!" },
+        ],
+      },
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-test",
+        kind: "choice",
+        skill: "Gramatyka",
+        title: "Test: rozdział 3",
+        instruction: "10 pytań z całego rozdziału. Jeśli odpowiesz dobrze na co najmniej 8 – rozdział 3 zaliczony. ¡Enhorabuena!",
+        items: [
+          { prompt: "„Bolą mnie oczy.”", options: ["Me duele los ojos.", "Me duelen los ojos.", "Me duelen mis ojos."], answer: 1, speakOptions: true },
+          { prompt: "„Co cię boli?”", options: ["¿Qué te duele?", "¿Qué duele tú?", "¿Qué te duelen?"], answer: 0, speakOptions: true },
+          { prompt: "„Jestem przeziębiona.”", options: ["Tengo resfriada.", "Soy resfriada.", "Estoy resfriada."], answer: 2, speakOptions: true },
+          { prompt: "„Mam gorączkę.”", options: ["Estoy fiebre.", "Tengo fiebre.", "Soy fiebre."], answer: 1, speakOptions: true },
+          { prompt: "„Boli mnie od tygodnia.”", options: ["Me duele desde una semana.", "Me duele hace desde una semana.", "Me duele desde hace una semana."], answer: 2, speakOptions: true },
+          { prompt: "„Nie musisz biec.”", options: ["No debes correr.", "No tienes que correr.", "No hay correr."], answer: 1, speakOptions: true, explanation: "no tener que = nie musieć; no deber = nie powinien." },
+          { prompt: "„Trzy razy dziennie.”", options: ["Tres veces al día.", "Tres veces del día.", "Cada tres días."], answer: 0, speakOptions: true },
+          { prompt: "„Dobrze jest chodzić pieszo.”", options: ["Está bien ir andando.", "Es bueno ir andando.", "Es buena ir andando."], answer: 1, speakOptions: true },
+          { prompt: "„Pijesz za dużo napojów gazowanych.”", options: ["Bebes demasiado refrescos.", "Bebes demasiadas refrescos.", "Bebes demasiados refrescos."], answer: 2, speakOptions: true },
+          { prompt: "„Używam telefonu mniej niż dwie godziny.”", options: ["Uso el móvil menos de dos horas.", "Uso el móvil menos que dos horas.", "Uso el móvil menos dos horas."], answer: 0, speakOptions: true },
+        ],
+      },
+    },
+    {
+      type: "exercise",
+      exercise: {
+        id: "es8-3-4-write",
+        kind: "write",
+        skill: "Pisanie",
+        title: "¡Ahora tú! Estoy enfermo / enferma",
+        instruction:
+          "Jesteś chory i nie możesz przyjść w sobotę na urodziny Hugo. Napisz mu wiadomość (8–10 zdań): co ci jest i od kiedy, co cię boli, co powiedział lekarz (co musisz, a czego nie powinieneś robić, jak brać lek) i co zrobisz, żeby szybko wyzdrowieć i żyć zdrowiej. Potem posłuchaj swojego tekstu i przeczytaj go na głos.",
+        checklist: [
+          "użyj estar + przymiotnik i tener + rzeczownik (estoy enfermo, tengo fiebre)",
+          "napisz, co cię boli: me duele / me duelen",
+          "napisz, od kiedy: desde… / desde hace…",
+          "przekaż rady lekarza: tengo que…, no debo…, cada… / … veces al día",
+          "dodaj ogólną radę: es importante… / es bueno…",
+          "przeproś i złóż życzenia (Lo siento… ¡Feliz cumpleaños!)",
+        ],
+        placeholder: "¡Hola, Hugo! Lo siento mucho, pero…",
+        model:
+          "¡Hola, Hugo! Lo siento mucho, pero el sábado no puedo ir a tu fiesta. Estoy enfermo: tengo gripe desde hace tres días. Tengo fiebre y me duelen la cabeza y la garganta. Hoy voy al médico con mi padre. El médico dice que tengo que estar en la cama y descansar. Tengo que tomar un jarabe tres veces al día y una pastilla cada ocho horas. No debo salir de casa durante una semana. Y no tengo que ir al instituto: ¡eso sí me gusta! Ahora bebo mucha agua y té con miel, porque es importante beber mucho con fiebre. ¡Feliz cumpleaños! Un abrazo, Marek",
+        modelPl:
+          "Cześć, Hugo! Bardzo mi przykro, ale w sobotę nie mogę przyjść na twoją imprezę. Jestem chory: mam grypę od trzech dni. Mam gorączkę i boli mnie głowa i gardło. Dziś idę z tatą do lekarza. Lekarz mówi, że muszę leżeć w łóżku i odpoczywać. Muszę brać syrop trzy razy dziennie i tabletkę co osiem godzin. Nie powinienem wychodzić z domu przez tydzień. I nie muszę chodzić do szkoły: to akurat mi się podoba! Teraz piję dużo wody i herbaty z miodem, bo przy gorączce ważne jest, żeby dużo pić. Wszystkiego najlepszego! Ściskam, Marek",
+      },
+    },
+    {
+      type: "selfcheck",
+      items: [
+        "Umiem powiedzieć, co mnie boli: me duele la cabeza, me duelen los pies.",
+        "Umiem powiedzieć, jak się czuję: estoy cansado, estoy resfriada, tengo fiebre.",
+        "Umiem rozmawiać z lekarzem i powiedzieć, od kiedy coś mi dolega: desde ayer, desde hace dos días.",
+        "Umiem mówić o obowiązkach i radach: tienes que, debes, no debes, no tienes que, hay que.",
+        "Umiem opowiedzieć o swoich nawykach i dawać rady: es importante dormir bien, comes demasiados dulces, duermo más de ocho horas.",
+      ],
+    },
+  ],
+};

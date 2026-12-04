@@ -200,6 +200,10 @@ import { lesson as spanishG8QueHayEnTuBarrio } from "./spanish/que-hay-en-tu-bar
 import { lesson as spanishG8ComoLlegoALaPlaza } from "./spanish/como-llego-a-la-plaza";
 import { lesson as spanishG8EnMetroOEnAutobus } from "./spanish/en-metro-o-en-autobus";
 import { lesson as spanishG8RepasoUnidad2 } from "./spanish/repaso-unidad-2-curso-8";
+import { lesson as spanishG8MeDueleLaCabeza } from "./spanish/me-duele-la-cabeza";
+import { lesson as spanishG8EnElMedico } from "./spanish/en-el-medico";
+import { lesson as spanishG8UnaVidaSana } from "./spanish/una-vida-sana";
+import { lesson as spanishG8RepasoUnidad3 } from "./spanish/repaso-unidad-3-curso-8";
 import { lesson as italianMiAlzoAlleSette } from "./italian/mi-alzo-alle-sette";
 import { lesson as italianComeVaiAScuola } from "./italian/come-vai-a-scuola";
 import { lesson as italianIlFineSettimanaMiRiposo } from "./italian/il-fine-settimana-mi-riposo";
@@ -475,6 +479,10 @@ export const polish: SourceLanguage = {
     "spanish/grade-8/como-llego-a-la-plaza": spanishG8ComoLlegoALaPlaza,
     "spanish/grade-8/en-metro-o-en-autobus": spanishG8EnMetroOEnAutobus,
     "spanish/grade-8/repaso-unidad-2": spanishG8RepasoUnidad2,
+    "spanish/grade-8/me-duele-la-cabeza": spanishG8MeDueleLaCabeza,
+    "spanish/grade-8/en-el-medico": spanishG8EnElMedico,
+    "spanish/grade-8/una-vida-sana": spanishG8UnaVidaSana,
+    "spanish/grade-8/repaso-unidad-3": spanishG8RepasoUnidad3,
     "italian/grade-7/mi-alzo-alle-sette": italianMiAlzoAlleSette,
     "italian/grade-7/come-vai-a-scuola": italianComeVaiAScuola,
     "italian/grade-7/il-fine-settimana-mi-riposo": italianIlFineSettimanaMiRiposo,
